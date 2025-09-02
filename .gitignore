@@ -1,0 +1,25 @@
+@"
+# Node / Next
+**/node_modules/
+**/.next/
+**/dist/
+**/build/
+**/.turbo/
+**/.vercel/
+**/.cache/
+
+# Env & secrets
+*.env
+*.env.*
+!.env.example
+
+# Logs & misc
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+coverage/
+.DS_Store
+.vscode/
+.idea/
+"@ | Out-File -Encoding utf8 .gitignore

@@ -1,0 +1,16 @@
+import Login from '@/components/Login'
+import { Metadata } from 'next'
+
+export const metadata: Metadata = {
+    title: "Login - Tuber",
+    description: "Publish your first video",
+    keywords: "signin, login, auth, signup, register, acount login, profile login, admin login"
+}
+
+const LoginRouter = () => {
+  return (
+    <Login />
+  )
+}
+
+export default LoginRouter

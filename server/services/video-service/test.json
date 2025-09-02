@@ -1,0 +1,56 @@
+{
+  "timestamp": 1747551576172,
+  "accountId": "992382599764",
+  "queue": "arn:aws:mediaconvert:ap-southeast-1:992382599764:queues/Default",
+  "jobId": "1747551565031-p93k04",
+  "status": "COMPLETE",
+  "userMetadata": {},
+  "outputGroupDetails": [
+    {
+      "outputDetails": [
+        {
+          "outputFilePaths": [
+            "s3://tuber123/stream/11da115f-1f70-4bb9-9fa2-4e2b2809c047/11da115f-1f70-4bb9-9fa2-4e2b2809c047_720p.m3u8"
+          ],
+          "durationInMs": 10010,
+          "videoDetails": {
+            "widthInPx": 1280,
+            "heightInPx": 720,
+            "averageBitrate": 3710527
+          }
+        },
+        {
+          "outputFilePaths": [
+            "s3://tuber123/stream/11da115f-1f70-4bb9-9fa2-4e2b2809c047/11da115f-1f70-4bb9-9fa2-4e2b2809c047_480p.m3u8"
+          ],
+          "durationInMs": 10010,
+          "videoDetails": {
+            "widthInPx": 640,
+            "heightInPx": 480,
+            "averageBitrate": 649395
+          }
+        }
+      ],
+      "playlistFilePaths": [
+        "s3://tuber123/stream/11da115f-1f70-4bb9-9fa2-4e2b2809c047/11da115f-1f70-4bb9-9fa2-4e2b2809c047.m3u8"
+      ],
+      "type": "HLS_GROUP"
+    }
+  ],
+  "paddingInserted": 0,
+  "blackVideoDetected": 0,
+  "warnings": [
+    {
+      "code": 230001,
+      "count": 1
+    },
+    {
+      "code": 230005,
+      "count": 1
+    },
+    {
+      "code": 240000,
+      "count": 1
+    }
+  ]
+}
